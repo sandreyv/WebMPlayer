@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>en</string>
+  <key>CFBundleExecutable</key>
+  <string>WebMPlayer</string>
+  <key>CFBundleIdentifier</key>
+  <string>local.webmplayer.app</string>
+  <key>CFBundleName</key>
+  <string>WebM Player</string>
+  <key>CFBundleDisplayName</key>
+  <string>WebM Player</string>
+  <key>CFBundleIconFile</key>
+  <string>AppIcon</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.2</string>
+  <key>CFBundleVersion</key>
+  <string>4</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>14.0</string>
+  <key>LSMultipleInstancesProhibited</key>
+  <true/>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>NSDesktopFolderUsageDescription</key>
+  <string>WebM Player needs access to Desktop files you choose and to save lossless native-resolution video frames there.</string>
+  <key>NSDocumentsFolderUsageDescription</key>
+  <string>WebM Player needs access to Documents files you choose so it can open and play local videos.</string>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>WebM Player needs access to Downloads files you choose so it can open and play local videos.</string>
+  <key>NSPrincipalClass</key>
+  <string>NSApplication</string>
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key>
+      <string>Video</string>
+      <key>CFBundleTypeRole</key>
+      <string>Viewer</string>
+      <key>LSHandlerRank</key>
+      <string>Alternate</string>
+      <key>LSItemContentTypes</key>
+      <array>
+        <string>public.movie</string>
+        <string>public.mpeg-4</string>
+        <string>com.apple.quicktime-movie</string>
+        <string>public.avi</string>
+        <string>org.matroska.mkv</string>
+        <string>org.webmproject.webm</string>
+        <string>public.webm</string>
+      </array>
+      <key>CFBundleTypeExtensions</key>
+      <array>
+        <string>3g2</string>
+        <string>3gp</string>
+        <string>asf</string>
+        <string>avi</string>
+        <string>divx</string>
+        <string>f4v</string>
+        <string>flv</string>
+        <string>m2t</string>
+        <string>m2ts</string>
+        <string>m4v</string>
+        <string>mkv</string>
+        <string>mov</string>
+        <string>mp4</string>
+        <string>mpe</string>
+        <string>mpeg</string>
+        <string>mpg</string>
+        <string>mts</string>
+        <string>mxf</string>
+        <string>ogm</string>
+        <string>ogv</string>
+        <string>rm</string>
+        <string>rmvb</string>
+        <string>ts</string>
+        <string>vob</string>
+        <string>webm</string>
+        <string>wmv</string>
+      </array>
+      <key>CFBundleTypeMIMETypes</key>
+      <array>
+        <string>video/3gpp</string>
+        <string>video/3gpp2</string>
+        <string>video/avi</string>
+        <string>video/mp4</string>
+        <string>video/mpeg</string>
+        <string>video/mp2t</string>
+        <string>video/ogg</string>
+        <string>video/quicktime</string>
+        <string>video/x-flv</string>
+        <string>video/x-matroska</string>
+        <string>video/x-ms-asf</string>
+        <string>video/x-ms-wmv</string>
+        <string>video/x-msvideo</string>
+        <string>video/webm</string>
+      </array>
+    </dict>
+  </array>
+</dict>
+</plist>

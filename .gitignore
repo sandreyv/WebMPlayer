@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+build/
+Package.resolved
+__pycache__/
+*.pyc
+.venv/
+*.xcuserstate
